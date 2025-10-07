@@ -1,0 +1,17 @@
+.color-button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #f9f9f9;
+}
+
+.color-button.active {
+    background: #0077cc;
+    color: #fff;
+}
+
+.colors {
+    margin: 20px 0;
+}

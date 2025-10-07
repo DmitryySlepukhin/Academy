@@ -1,0 +1,15 @@
+.list-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.list-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}

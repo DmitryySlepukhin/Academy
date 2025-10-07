@@ -1,0 +1,21 @@
+.detail-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.detail-title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.description {
+  margin-bottom: 20px;
+}
